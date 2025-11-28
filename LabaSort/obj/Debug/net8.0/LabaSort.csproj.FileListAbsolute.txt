@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\bin\Debug\net8.0\LabaSort.exe
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\bin\Debug\net8.0\LabaSort.deps.json
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\bin\Debug\net8.0\LabaSort.runtimeconfig.json
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\bin\Debug\net8.0\LabaSort.dll
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\bin\Debug\net8.0\LabaSort.pdb
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\LabaSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\LabaSort.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\LabaSort.AssemblyInfo.cs
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\LabaSort.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\LabaSort.dll
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\refint\LabaSort.dll
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\LabaSort.pdb
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\LabaSort.genruntimeconfig.cache
+C:\Users\User\Desktop\Аэлина\Новая папка\LabaSort\LabaSort\obj\Debug\net8.0\ref\LabaSort.dll
